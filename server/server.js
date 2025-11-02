@@ -1,12 +1,7 @@
-﻿// Student assignment - manual/simple implementation
-// Kept intentionally simple for the assignment submission.
-// - lowdb (file-based JSON) used for persistence
-// - passwords stored as plain text (by assignment requirement)
-// - no external DB or heavy native modules
 // server.js
 const express = require('express');
 const cors = require('cors');
-// persistence switched to lowdb (file-based JSON). mongoose/sqlite removed.
+// persistence switched to lowdb (file-based JSON).
 const app = express();
 const logger = require('./logger');
 const port = 3001;
