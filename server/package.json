@@ -12,6 +12,7 @@
   "dependencies": {
     "cors": "^2.8.5",
     "express": "^5.1.0",
+    "lowdb": "^3.0.0",
     "winston": "^3.18.3"
   }
 }
