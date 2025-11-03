@@ -1,0 +1,19 @@
+{
+  "users": [
+    {
+      "username": "autotest_user",
+      "password": "pass123",
+      "role": "student"
+    },
+    {
+      "username": "imran",
+      "password": "imranpass",
+      "role": "student"
+    },
+    {
+      "username": "student1",
+      "password": "12345",
+      "role": "student"
+    }
+  ]
+}
